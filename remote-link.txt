@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://extensive-builders-bra-title.trycloudflare.com/vnc.html
+URL       : https://bulletin-controlling-las-tablet.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-03 12:24:53
+Created   : 2026-12-04 08:48:49
 =======================================================
